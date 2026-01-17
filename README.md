@@ -320,7 +320,7 @@ Este projeto está licenciado sob a [MIT License](LICENSE).
 
 ---
 
-⭐ **Se este projeto foi útil, deixe uma estrela!** ⭐
+
 
 [//]: # ()
 [//]: # (📧 **Dúvidas ou sugestões?** Abra uma [issue]&#40;https://github.com/seu-usuario/bulkhead-demo/issues&#41;)
